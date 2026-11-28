@@ -58,6 +58,9 @@ header{
     font-weight: 400;
     color: #757575;
 }
+.back{
+    background-image: url(./Mask\ Group.png);
+}
 .bt{
     background-color: white;
     color: black;
@@ -69,6 +72,57 @@ header{
 }
 .imad{
     display: none;
+}
+.box{
+    width: 80px;
+    padding: 40px 80px;
+    background-color: #F0FEEB;
+    border-radius: 8px;
+    text-align: center;
+}
+.box:hover{
+    background-image: url(./115\ 2.png);
+}
+.txt1{
+    font-size: 38px;
+    font-weight: 500;
+    width: 500px;
+}
+.sp1{
+    color: #8BAC3E;
+}
+.pr{
+    font-size: 16px;
+    font-weight: 500;   
+}
+.mr{
+    margin-top: 15px;
+}
+.pr2{
+    font-size: 14px;
+    font-weight: 400;
+    color: #333333;
+}
+.bk{
+    background-color: #DEEBEC;
+}
+.bk1{
+    background-color: #EAEEFA;
+}
+.bk2{
+    background-color: #F9EEF3;
+}
+.bk3{
+    background-color: #F3F7D9;
+}
+.main1{
+    margin-top: 20px;
+}
+.disp2{
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    margin-top: 30px;
 }
 
 
@@ -85,8 +139,7 @@ header{
     .ima{
         display: none;
     }
-    .left{
-        /* padding: 0px 30px; */
+    .left, .txt1{
         width: 90%;
         padding-left: 10px;
     }
@@ -96,5 +149,16 @@ header{
     }
     .txt{
         font-size: 50px;
+    }
+    .bk, .kb, .bk3, .disp2{
+        display: none;
+    }
+    .txt1{
+        font-size: 24px;
+    }
+    .box{
+        width: 20px;
+        padding: 20px 80px;
+        
     }
 }
